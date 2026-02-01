@@ -1,0 +1,82 @@
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Page title */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input section */
+label {
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"] {
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Form area */
+#formArea {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* Table header */
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Status colors */
+td:nth-child(3) {
+    font-weight: bold;
+}
+
+/* Chart */
+canvas {
+    display: block;
+    margin: 30px auto;
+}

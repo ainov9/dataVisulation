@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Validation</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+<h2>Student Validation System</h2>
+
+<label>Number of students:</label>
+<input type="number" id="totalStudents">
+<button onclick="start()">Start</button>
+
+<div id="formArea"></div>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Average</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<canvas id="chart" width="300"></canvas>
+<div id="stats" class="box">
+  <h3>Statistics</h3>
+  <p>Total Students: <span id="totalCount">0</span></p>
+  <p>Validé: <span id="validCount">0</span></p>
+  <p>Ratt: <span id="rattCount">0</span></p>
+  <p>Non Validé: <span id="nvCount">0</span></p>
+</div>
+
+
+<script src="app.js"></script>
+
+  <!-- Step 5: history -->
+  <button onclick="saveData()">Save Results (History)</button>
+  <button onclick="saveExcel()">Save as Excel</button>
+
+
+</body>
+</html>
